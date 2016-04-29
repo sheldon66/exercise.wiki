@@ -1,0 +1,1 @@
+[ex1-16](http://stackoverflow.com/questions/7376566/can-an-ansi-c-compliant-implementation-include-additional-functions-in-its-stand)
